@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f7fb;
+  color: #1f2937;
+}
+
+.container {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.narrow {
+  max-width: 420px;
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+input,
+button,
+.button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #c7d2fe;
+}
+
+button,
+.button {
+  background: #4f46e5;
+  color: white;
+  border: 0;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button.danger {
+  background: #dc2626;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.file-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.file-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  padding: 10px;
+  background: #eef2ff;
+  border-radius: 8px;
+  align-items: start;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+.file-main {
+  display: grid;
+  gap: 4px;
+}
+
+.file-main code {
+  word-break: break-all;
+  background: #e2e8f0;
+  padding: 6px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.file-actions {
+  display: grid;
+  gap: 6px;
+}
+
+.hint {
+  font-size: 12px;
+  color: #374151;
+}

@@ -1,0 +1,24 @@
+{
+  "name": "peer_to_peer",
+  "version": "1.0.0",
+  "description": "Simple multi-device peer-to-peer file sharing with BitTorrent",
+  "main": "tracker.js",
+  "scripts": {
+    "tracker": "node tracker.js",
+    "seed": "node seed.js",
+    "download": "node download.js",
+    "web": "node web-server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bittorrent-tracker": "^11.2.3",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "minimist": "^1.2.8",
+    "multer": "^2.1.1",
+    "webtorrent": "^3.0.11"
+  }
+}

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Peer-to-peer file sharing (BitTorrent)
 
 This project lets multiple devices share and download files over BitTorrent.
@@ -76,3 +77,6 @@ npm run download -- --magnet "PASTE_MAGNET_URI_HERE" --tracker "http://192.168.1
 - Keep the seeder process running while others download.
 - Allow Node.js through firewall on the tracker/seeder machine.
 - All devices must be on reachable network (LAN or port-forwarded setup).
+=======
+# p2p
+>>>>>>> d0897fadabeae5b5b8de7821b1d694f2cb0a90cd
